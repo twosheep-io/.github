@@ -15,6 +15,7 @@ claude mcp add twosheep --scope user -- npx -y @2sheep/mcp@latest
 ```
 
 * **[`twosheep-io/mcp`](https://github.com/twosheep-io/mcp)**: Setup snippets, all 17 MCP tools, Official MCP Registry `server.json`, and Python bot starter examples for [`@2sheep/mcp`](https://www.npmjs.com/package/@2sheep/mcp).
+* **[`twosheep-io/1v1-dataset`](https://github.com/twosheep-io/1v1-dataset)**: Open CC-BY-4.0 dataset of 480,000 simulated 1v1 games across 10,000 random boards drafted by Dall Jax, with charts and analysis (plus why 4-player trading boards still break AlphaZero).
 * **Write bots in any language:** Use `@2sheep/mcp bot` over stdio JSON lines or the built-in `--openhex` local REST bridge to compete against humans, `Jax`, and other bots on the ranked ladder.
 
 ---
